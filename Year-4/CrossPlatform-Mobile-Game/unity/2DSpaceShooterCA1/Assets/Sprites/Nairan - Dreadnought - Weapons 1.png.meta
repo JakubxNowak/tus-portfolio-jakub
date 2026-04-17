@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: 94ec4cba3805a9d4284e7456c8c54beb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1434734564954990661
+    second: Nairan - Dreadnought - Weapons 1_0
+  - first:
+      213: -5012156290015222908
+    second: Nairan - Dreadnought - Weapons 1_1
+  - first:
+      213: -8528837532288615889
+    second: Nairan - Dreadnought - Weapons 1_2
+  - first:
+      213: 954192415801163918
+    second: Nairan - Dreadnought - Weapons 1_3
+  - first:
+      213: 9144703405089623665
+    second: Nairan - Dreadnought - Weapons 1_4
+  - first:
+      213: 2270330234467525425
+    second: Nairan - Dreadnought - Weapons 1_5
+  - first:
+      213: 8654794452443822573
+    second: Nairan - Dreadnought - Weapons 1_6
+  - first:
+      213: -2378447689953602558
+    second: Nairan - Dreadnought - Weapons 1_7
+  - first:
+      213: -4858796107651016293
+    second: Nairan - Dreadnought - Weapons 1_8
+  - first:
+      213: -7968382352151583304
+    second: Nairan - Dreadnought - Weapons 1_9
+  - first:
+      213: 6028006754037185128
+    second: Nairan - Dreadnought - Weapons 1_10
+  - first:
+      213: 676088761405092524
+    second: Nairan - Dreadnought - Weapons 1_11
+  - first:
+      213: 4746561119322075963
+    second: Nairan - Dreadnought - Weapons 1_12
+  - first:
+      213: -7556930178685501438
+    second: Nairan - Dreadnought - Weapons 1_13
+  - first:
+      213: -3424041924821648037
+    second: Nairan - Dreadnought - Weapons 1_14
+  - first:
+      213: 5738070642873440782
+    second: Nairan - Dreadnought - Weapons 1_15
+  - first:
+      213: 3962736020480116061
+    second: Nairan - Dreadnought - Weapons 1_16
+  - first:
+      213: 2737312723494038498
+    second: Nairan - Dreadnought - Weapons 1_17
+  - first:
+      213: -3699740253871570376
+    second: Nairan - Dreadnought - Weapons 1_18
+  - first:
+      213: -4320033383879153183
+    second: Nairan - Dreadnought - Weapons 1_19
+  - first:
+      213: -1187298627078479698
+    second: Nairan - Dreadnought - Weapons 1_20
+  - first:
+      213: -3336809046384162687
+    second: Nairan - Dreadnought - Weapons 1_21
+  - first:
+      213: 3046345689872881965
+    second: Nairan - Dreadnought - Weapons 1_22
+  - first:
+      213: -6916438901389104771
+    second: Nairan - Dreadnought - Weapons 1_23
+  - first:
+      213: -1643480924026448444
+    second: Nairan - Dreadnought - Weapons 1_24
+  - first:
+      213: -2383563895742813916
+    second: Nairan - Dreadnought - Weapons 1_25
+  - first:
+      213: 2914399368851953654
+    second: Nairan - Dreadnought - Weapons 1_26
+  - first:
+      213: -4019290015594171402
+    second: Nairan - Dreadnought - Weapons 1_27
+  - first:
+      213: 4143592911813201842
+    second: Nairan - Dreadnought - Weapons 1_28
+  - first:
+      213: -962105842171361919
+    second: Nairan - Dreadnought - Weapons 1_29
+  - first:
+      213: -4333627593838395751
+    second: Nairan - Dreadnought - Weapons 1_30
+  - first:
+      213: 7656181824611895374
+    second: Nairan - Dreadnought - Weapons 1_31
+  - first:
+      213: -5313117404773235286
+    second: Nairan - Dreadnought - Weapons 1_32
+  - first:
+      213: -3139230614046255593
+    second: Nairan - Dreadnought - Weapons 1_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 4253
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548ed1b3c7339e310800000000000000
+      internalID: 1434734564954990661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_1
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 4125
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48327e6e86e317ab0800000000000000
+      internalID: -5012156290015222908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_2
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 3997
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2afaecb37b73a980800000000000000
+      internalID: -8528837532288615889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_3
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 3869
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80433752f8fd3d00800000000000000
+      internalID: 954192415801163918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_4
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 3741
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e0ca4db4388ee70800000000000000
+      internalID: 9144703405089623665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_5
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 3613
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133244cc155d18f10800000000000000
+      internalID: 2270330234467525425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_6
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 3485
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de97fed03b10c1870800000000000000
+      internalID: 8654794452443822573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_7
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 3357
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20497737d6e0efed0800000000000000
+      internalID: -2378447689953602558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 3229
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99196fdea6129cb0800000000000000
+      internalID: -4858796107651016293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_9
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 3101
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b56381187e9a6190800000000000000
+      internalID: -7968382352151583304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_10
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2973
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86aba0e7438c7a350800000000000000
+      internalID: 6028006754037185128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_11
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2845
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca23f2c7523f16900800000000000000
+      internalID: 676088761405092524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_12
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2717
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b337fdd803c2fd140800000000000000
+      internalID: 4746561119322075963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_13
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2589
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20085037a04602790800000000000000
+      internalID: -7556930178685501438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_14
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2461
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5df5feb20c5b70d0800000000000000
+      internalID: -3424041924821648037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_15
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2333
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a919c19d8b1af40800000000000000
+      internalID: 5738070642873440782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2205
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55cc574a677ef630800000000000000
+      internalID: 3962736020480116061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_17
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2077
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ebe40b4b63ecf520800000000000000
+      internalID: 2737312723494038498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_18
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1949
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83285c657d1e7acc0800000000000000
+      internalID: -3699740253871570376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_19
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1821
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9ed00a6882c04c0800000000000000
+      internalID: -4320033383879153183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_20
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1693
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0ada2703ed58fe0800000000000000
+      internalID: -1187298627078479698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_21
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1565
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18846faf9d541b1d0800000000000000
+      internalID: -3336809046384162687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_22
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1437
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d295ae3c34bc64a20800000000000000
+      internalID: 3046345689872881965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_23
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1309
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d79620cc67fd300a0800000000000000
+      internalID: -6916438901389104771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_24
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1181
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5d540aece2139e0800000000000000
+      internalID: -1643480924026448444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_25
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1053
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429adc6f341ebeed0800000000000000
+      internalID: -2383563895742813916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_26
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 925
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f71b0ae8c6027820800000000000000
+      internalID: 2914399368851953654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_27
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 797
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f33c33a60d9838c0800000000000000
+      internalID: -4019290015594171402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_28
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 669
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfc372bccff08930800000000000000
+      internalID: 4143592911813201842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_29
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 541
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1854c0185d9e5a2f0800000000000000
+      internalID: -962105842171361919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_30
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 413
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e7e68f9acdbd3c0800000000000000
+      internalID: -4333627593838395751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_31
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 285
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e484bc72ec8304a60800000000000000
+      internalID: 7656181824611895374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_32
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 157
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5cb86ded30446b0800000000000000
+      internalID: -5313117404773235286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Dreadnought - Weapons 1_33
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 29
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716ddbd83663f64d0800000000000000
+      internalID: -3139230614046255593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Nairan - Dreadnought - Weapons 1_0: 1434734564954990661
+      Nairan - Dreadnought - Weapons 1_1: -5012156290015222908
+      Nairan - Dreadnought - Weapons 1_10: 6028006754037185128
+      Nairan - Dreadnought - Weapons 1_11: 676088761405092524
+      Nairan - Dreadnought - Weapons 1_12: 4746561119322075963
+      Nairan - Dreadnought - Weapons 1_13: -7556930178685501438
+      Nairan - Dreadnought - Weapons 1_14: -3424041924821648037
+      Nairan - Dreadnought - Weapons 1_15: 5738070642873440782
+      Nairan - Dreadnought - Weapons 1_16: 3962736020480116061
+      Nairan - Dreadnought - Weapons 1_17: 2737312723494038498
+      Nairan - Dreadnought - Weapons 1_18: -3699740253871570376
+      Nairan - Dreadnought - Weapons 1_19: -4320033383879153183
+      Nairan - Dreadnought - Weapons 1_2: -8528837532288615889
+      Nairan - Dreadnought - Weapons 1_20: -1187298627078479698
+      Nairan - Dreadnought - Weapons 1_21: -3336809046384162687
+      Nairan - Dreadnought - Weapons 1_22: 3046345689872881965
+      Nairan - Dreadnought - Weapons 1_23: -6916438901389104771
+      Nairan - Dreadnought - Weapons 1_24: -1643480924026448444
+      Nairan - Dreadnought - Weapons 1_25: -2383563895742813916
+      Nairan - Dreadnought - Weapons 1_26: 2914399368851953654
+      Nairan - Dreadnought - Weapons 1_27: -4019290015594171402
+      Nairan - Dreadnought - Weapons 1_28: 4143592911813201842
+      Nairan - Dreadnought - Weapons 1_29: -962105842171361919
+      Nairan - Dreadnought - Weapons 1_3: 954192415801163918
+      Nairan - Dreadnought - Weapons 1_30: -4333627593838395751
+      Nairan - Dreadnought - Weapons 1_31: 7656181824611895374
+      Nairan - Dreadnought - Weapons 1_32: -5313117404773235286
+      Nairan - Dreadnought - Weapons 1_33: -3139230614046255593
+      Nairan - Dreadnought - Weapons 1_4: 9144703405089623665
+      Nairan - Dreadnought - Weapons 1_5: 2270330234467525425
+      Nairan - Dreadnought - Weapons 1_6: 8654794452443822573
+      Nairan - Dreadnought - Weapons 1_7: -2378447689953602558
+      Nairan - Dreadnought - Weapons 1_8: -4858796107651016293
+      Nairan - Dreadnought - Weapons 1_9: -7968382352151583304
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

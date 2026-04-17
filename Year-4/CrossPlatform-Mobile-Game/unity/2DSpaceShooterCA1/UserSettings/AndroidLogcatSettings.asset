@@ -1,0 +1,147 @@
+{
+    "m_SelectedDeviceId": "adb-R5CW51EC45E-inWfaf._adb-tls-connect._tcp",
+    "m_SelectedProcess": {
+        "deviceId": "adb-R5CW51EC45E-inWfaf._adb-tls-connect._tcp",
+        "name": "com.jakubxnexuz.earthvsnautolids",
+        "processId": 21478,
+        "exited": false
+    },
+    "m_SelectedPriority": 0,
+    "m_KnownProcessesForSerialization": [
+        {
+            "deviceId": "192.168.68.103:35849",
+            "name": "com.android.settings",
+            "processId": 6193,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.68.103:35849",
+            "name": "com.jakubxnexuz.earthvsnautolids",
+            "processId": 15836,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.68.103:40869",
+            "name": "com.jakubxnexuz.earthvsnautolids",
+            "processId": 22228,
+            "exited": false
+        },
+        {
+            "deviceId": "adb-R5CW51EC45E-inWfaf._adb-tls-connect._tcp",
+            "name": "com.android.settings",
+            "processId": 32614,
+            "exited": true
+        },
+        {
+            "deviceId": "adb-R5CW51EC45E-inWfaf._adb-tls-connect._tcp",
+            "name": "com.sec.android.app.launcher",
+            "processId": 5428,
+            "exited": false
+        },
+        {
+            "deviceId": "adb-R5CW51EC45E-inWfaf._adb-tls-connect._tcp",
+            "name": "com.jakubxnexuz.earthvsnautolids",
+            "processId": 21478,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.68.110:41757",
+            "name": "com.sec.android.app.launcher",
+            "processId": 5428,
+            "exited": false
+        }
+    ],
+    "m_Tags": {
+        "m_Entries": [
+            {
+                "m_Name": "Filter by all listed tags",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "No Filter",
+                "m_Selected": true
+            },
+            {
+                "m_Name": "",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "Tag Control...",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "Unity",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "CRASH",
+                "m_Selected": false
+            }
+        ]
+    },
+    "m_ExtraWindowState": {
+        "Type": 0,
+        "Height": 0.0
+    },
+    "m_MemoryViewerState": {
+        "MemoryWindowWidth": 170.0,
+        "MemoryTypeEnabled": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+        ],
+        "MemoryGroup": 2,
+        "AutoCapture": true
+    },
+    "m_FilterOptions": {
+        "m_Filter": "",
+        "m_UseRegularExpressions": false,
+        "m_MatchCase": false
+    },
+    "m_SymbolPaths": [],
+    "m_CaptureVideoSettings": {
+        "TimeLimitEnabled": false,
+        "TimeLimit": 180,
+        "VideoSizeEnabled": false,
+        "VideoSizeX": 1280,
+        "VideoSizeY": 720,
+        "BitRateEnabled": false,
+        "BitRateK": 20000,
+        "DisplayIdEnabled": false,
+        "DisplayId": ""
+    },
+    "m_ScreenCaptureSettings": {
+        "Mode": 0,
+        "m_LastSaveLocation": [
+            "C:\\Github\\CrossPlatfromCA1\\unity\\2DSpaceShooterCA1",
+            "C:\\Github\\CrossPlatfromCA1\\unity\\2DSpaceShooterCA1"
+        ]
+    },
+    "m_QueryLayoutSettings": {
+        "LastLayoutSaveLocation": "",
+        "LastScreenshotSaveLocation": ""
+    },
+    "m_InputSettings": {
+        "ShiftModifier": false,
+        "SendText": "",
+        "PosixKillSignal": 0,
+        "TargetProcess": {
+            "deviceId": "",
+            "name": "",
+            "processId": 0,
+            "exited": false
+        }
+    },
+    "m_AutoScroll": 2
+}
